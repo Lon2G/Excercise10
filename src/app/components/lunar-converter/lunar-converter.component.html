@@ -1,0 +1,60 @@
+<div class="converter-container">
+  <h1 class="title">Chuyển đổi Dương lịch thành Âm lịch</h1>
+
+  <div class="form-section">
+    <div class="form-row">
+      <div class="form-field">
+        <label for="days">Ngày</label>
+        <select class="form-select" id="days" name="days" [(ngModel)]="selectedDay">
+          <option *ngFor="let day of days" [value]="day">{{ day }}</option>
+        </select>
+      </div>
+
+      <div class="form-field">
+        <label for="months">Tháng</label>
+        <select class="form-select" id="months" name="months" [(ngModel)]="selectedMonth">
+          <option *ngFor="let month of months" [value]="month">{{ month }}</option>
+        </select>
+      </div>
+
+      <div class="form-field">
+        <label for="years">Năm</label>
+        <select class="form-select" id="years" name="years" [(ngModel)]="selectedYear">
+          <option *ngFor="let year of years" [value]="year">{{ year }}</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="btn-convert" (click)="convertToLunar()">Chuyển đổi</button>
+  </div>
+
+  <div class="result-section" *ngIf="showResult && lunarResult">
+    <h2 class="result-title">Âm Lịch</h2>
+    <table class="result-table">
+      <tbody>
+        <tr>
+          <td class="label">Thứ trong tuần</td>
+          <td class="value">{{ lunarResult.dayOfWeek }}</td>
+        </tr>
+        <tr>
+          <td class="label">Ngày tháng năm âm</td>
+          <td class="value">
+            {{ lunarResult.lunarDay }}/{{ lunarResult.lunarMonth }}/{{ lunarResult.lunarYear }}
+          </td>
+        </tr>
+        <tr>
+          <td class="label">Năm</td>
+          <td class="value">{{ lunarResult.zodiacYear }}</td>
+        </tr>
+        <tr>
+          <td class="label">Tháng</td>
+          <td class="value">{{ lunarResult.monthName }}</td>
+        </tr>
+        <tr>
+          <td class="label">Ngày</td>
+          <td class="value">{{ lunarResult.dayName }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

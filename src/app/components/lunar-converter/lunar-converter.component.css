@@ -1,0 +1,146 @@
+.converter-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+  color: #0066cc;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 2px solid #0066cc;
+  border-radius: 5px;
+  background-color: #f0f8ff;
+}
+
+.form-section {
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  align-items: flex-end;
+}
+
+.form-field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.form-select:focus {
+  outline: none;
+  border-color: #0066cc;
+  box-shadow: 0 0 3px rgba(0, 102, 204, 0.3);
+}
+
+.btn-convert {
+  width: 100%;
+  padding: 10px;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-convert:hover {
+  background-color: #0052a3;
+}
+
+.btn-convert:active {
+  background-color: #003d7a;
+}
+
+.result-section {
+  margin-top: 30px;
+  border: 2px solid #0066cc;
+  border-radius: 5px;
+  padding: 15px;
+  background-color: #f9f9f9;
+}
+
+.result-title {
+  text-align: center;
+  color: #0066cc;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 0 15px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.result-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.result-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.result-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.result-table td {
+  padding: 10px 5px;
+  font-size: 14px;
+}
+
+.result-table td.label {
+  font-weight: normal;
+  color: #555;
+  width: 50%;
+}
+
+.result-table td.value {
+  font-weight: normal;
+  color: #000;
+  text-align: left;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .converter-container {
+    padding: 15px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  .form-field {
+    width: 100%;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+}
